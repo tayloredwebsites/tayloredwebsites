@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Taylored Web Sites - Home</title>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <link href="./tws.css" rel="stylesheet" type="text/css" />
+  <meta name="description" content="Taylored Web Sites Home Page" />
+  <meta name="keywords" content="Taylored Web Sites, Taylored Websites, tayloredwebsites, tayloredwebsites.com, HTML developer, CSS developer, javascript developer, Ruby developer, Rails developer, Ruby on Rails developer, table-less layout, Web Developer, Web Site Developer" />
+  <!--[if lt IE 9]>
+    <script src="../../scripts/html5shiv/html5shiv.js"></script>
+  <![endif]-->
+  <script src="../../scripts/jquery/jquery-1.10.1.min.js" type="text/javascript"></script>
+</head>
+
+<body>
+  <header role="banner" id="body-header">
+    <h1 id="header-logo"><a href="./index.html"><span class="offscreen">Taylored Web Sites</span></a></h1>
+    <aside role="complementary" id="body-header-info" itemscope itemtype="http://schema.org/Person">
+      <p itemprop="name">Dave Taylor</p>
+      <p itemprop="telephone" href="tel:12032884074">(203)288-4074</p>
+      <p itemprop="email" ><a href="mailto:tayloredwebsites@me.com">tayloredwebsites@me.com</a></p>
+    </aside>
+  </header>
+  <nav role="navigation" id="pri-nav">
+    <ul class="nav-l1">
+      <li><a href="./index.html"><span>Home</span></a></li>
+      <li><a href="./code.html"><span>My Code</span></a></li>
+      <li><a href="./connections.html"><span>Connections</span></a></li>
+    </ul>
+  </nav>
+  <section id="content_main" role="main">
+    <article>
+      <h2>Web Computer Language experiences</h2>
+      <section>
+        <h3>HTML &amp; CSS skills</h3>
+        <p>I have been professionally programming since 1977, started coding websites in 1998 when I realized that websites would become the most important place for communication in the future. I commuted to Manhattan for a year and a half doing HTML and CSS for Design Firms using the then 'new' table-less layout techniques and IE6 hacks for a consistent browser experience. I wrote high quality code, and had the benefit of writing HTML with the understanding how it is used by the backend server. I am now loving the power and functionality of SASS, HTML5, and CSS3 features that have enhanced and simplified Web Development. FYI, this website is written with simple HTML and CSS, which can be viewed by viewing the page source.</p>
+      </section>
+      <section>
+        <h3>JavaScript</h3>
+        <p>I have been coding Javascript since 1998. I originally used pure JavaScript to manipulate the DOM in Internet Explorer and Netscape. I later used the Prototype and Scriptaculous libraries to have better cross browser code. I got on the AJAX bandwagon when it first came out. I have spent some time on the Javascript front end frameworks such as React and Ember, as well as Elm</p>
+        <p>I have a love hate relationship with JavaScript.  Originally it provided a hodgepodge of state of the art (at that time) tools to web pages.  Javascript has significantly lacked convention, but there have been improvements in this and enhancements such as typescript.  Recent enhancements to Javascript, including server-side Javascript with Node, and more use of its functional features have helped it improve as a language.</p>
+      </section>
+      <section>
+        <h3>Ruby on Rails</h3>
+        <p>I have been coding with Ruby on Rails since 2006. I found that I could develop websites three times faster than using Java J2EE tools, and at the same time have automated testing of the product.</p>
+        <p>I found that Ruby on Rails has made a significant contribution to web development, especially with its convention over configuration, and a rich set of tools available. I find the Ruby language orientation of being english-like has made it hard for the documentation to be clear about what types of arguments are being passed, and thus harder to read and understand.</p>
+      </section>
+      <section>
+        <h3>Future Language Explorations</h3>
+        <p>I have started playing with Rust. I love how this language uses convention over configuration, and has a top notch infrastructure.  I was hoping that this language could becomea good general purpose language, but I am finding the language much too complex for that, and seems that it will be relegated for programming closer to the metal, such as for micro-controllers, O/S, and other lower level infrastructure projects.  I expect that it will eventually supplant C and C++.</p>
+        <p>I am curious about the kotlin language, as its goal is to be the better java.  I loved working in Java decades ago (as is was well documented and open), but found coding required much too much verbiage.  I eventually switched over to Ruby on Rails, because I could code three times faster, and have automated testing to boot.</p>
+        <p>I have been developing a web site in Ruby on Rails, then writing is again in other languages, to compare the tool sets.  I will be curious how easily the web sites will work with mobile devices.</p>
+        <p>I understand that there is a trend in programming to use 'AI' tools to help develop code.  I am afraid that depending upon suggestions from a tool developed from pattern 'matches' will tend to degenerate programming away from the design and programming requirements.  I am especially concerned that users will start to defer to 'AI' tools, instead of using them for assistance, and thereby no longer understand what they are doing.</p>
+      </section>
+    </article>
+    <!-- article>
+      <h2>Ruby on Rails projects</h2>
+      <section>
+        <h3>PARLO Tracker</h3>
+        <p>Since I started working at The 21st Partnership for STEM Education, I have been maintaining and enhancing the Tracker website written in Ruby on Rails.  This software is a Learning Outcome Management System, so that learning outcome based education can keep track of them (to keep track of what the student learns, not what grade they get in a course).  We enhanced tracker so that it had a better user interface and good looking responsive layout. Much of my time recently has been developing procedures so staff could do all data loading procedures and the new year rollover procedures, as well as provided enhanced dashboards for the various user types.</p>
+        <h4>Demo</h4>
+        <p>Because this software is not open sourced, I cannot demonstrate any code that I have developed for it.  You can see the site working on a <a href='https://proui.parloproject.org/' target='_blank'>demo system</a> with student login: eth_student9/password, teacher login: bteacher1/password. Note: the testing student Aaron Ortiz in in the teacher's Biology - Section 0</p>
+      </section>
+      <section>
+        <h3>OAuth 2 prototype coding</h3>
+        <p>I have some prototype code that I developed that can provide some insight as to the quality of my coding skills.  There is the possibliity that 21pstem will need to be able to interface with a variety of Document Management Systems (DMS) in the Tracker software.  Since I have been working part time, I have spent some time developing a prototype for this on my own time.  It is based upon using the standard Devise gem for user authentication to the system, and allows the user to get access to files in more than one document system using OAuth2.  Note: I am not using OAuth2 to authenticate against against another system like facebook (like so many do), but as an authorization system to resources such as a DMS.  I use the omniauth gem, and the omniauth-google-oauth2 gems to authorize to google, and google-api-client for accessing the files on google drive.  The intention would be to add other providers to give access to document systems such as Microsoft 365, etc.</p>
+        <h4>Code sample</h4>
+        <p>Since this is a prototype involving document security, I do not have it running on the internet.  If you are interested in seeing the code or trying to run it locally on your computer please go to <a href='https://github.com/tayloredwebsites/OmniAccess' target='_blank'>OmniAccess repository on github</a>.  The readme should have sufficient instructions to install it locally (if you have issues, please let me know).</p>
+      </section>
+      <section>
+        <h3>Davis Bacon Act - Retirement Fund accounting.</h3>
+        <p>In 2006, I created a Ruby on Rails site to manage monthly deposits to a Retirement Fund.  This was needed, because the client does federal work, and wanted to place the required pay difference into the employee's retirement fund. It was coded so that if the accounting period changes, all future accounting period activity is ignored and adjustments may be made, to ensure it ties out with the accounting system.  The client has continued to using this, to this day.  During a recent upgrade to their Microsoft Servers, I moved the system to a new server, and at the same time, upgraded the software from Rails 2 to Rails 4 (This software is stable, and I have only needed to touch this software during system updates).  Note: this is the project that got me to love Ruby on Rails, because I could create a website with automated testing built in, in one third the time it would take to create one in Java.</p>
+        <h4>Code sample</h4>
+        <p>If you think that you might have the need for this specialized accounting software, please let me know, as I can customize the code if needed, and my client can help train you on the use of it.  I used to have a demo site running on heroku, but I have not kept that site up and running, but will get going again if there is interest.  If you review the <a href='https://github.com/tayloredwebsites/davis_bacon_401k' target='_blank'>Davis Bacon 401k Repository Code on Github</a>, please keep in mind that it was developed with the coding standards of 10 years ago.  If you are interested in trying to run the code locally on your computer please let me know, and I will be sure to update the Read Me (note it is the default from Rails 1) to at least include installation instructions.</p>
+      </section>
+      <section>
+        <h3>Estimation System</h3>
+        <p>I developed this table driven quote/estimation system so my client could generate quotes for their business. In all fairness, I told the client that I had seen two other estimation systems fail, due to the wide differences between the approaches of the salespeople.  They chose to continue to have it developed.  The hopes was that the system was table driven would be flexible enough.  The driving force behind this was so that by being able to match the details of a quote to the actual costs, the estimates could become more accurate and help the company with tight margins.</p>
+        <h4>Code sample</h4>
+        <p>The estimates are table driven, and involves a fairly complex structure of tables to be able to generate them.  I used to have a demo site running on heroku, but I have not kept that site up and running, but will get going again if there is interest.  If you review the <a href='https://github.com/tayloredwebsites/tws_estimation' target='_blank'>tws_estimation Repository Code on Github</a>, please keep in mind that if this ever becomes used, I will spend the time to refactor the extremely complex view of the estimation entry page.  If you are interested in trying to run the code locally on your computer please let me know, and I will be sure to add installation instructions to the read me.</p>
+      </section>
+    </article -->
+    <article>
+      <h2>Other Skills</h2>
+      <section>
+        <h3>Database design and SQL coding.</h3>
+        <p>I have been designing and Developing SQL and relational databases since 1996.  I have used a wide variety of databases (MySQL, PostgreSQL, MS SQL Server, Oracle, and others), and have written a lot of SQL (Structured Query Language), designed databases with a good balance between normalizing and denormalizing the tables, and have converted databases to new structures, ensuring the data is properly prepared for the conversion (scrubbing data).</p>
+      </section>
+      <section>
+        <h3>Gathering requirements from users.</h3>
+        <p>Though I am not a Business Analyst, as a consultant, I have regularly developed a good general understanding of business needs (I have an MBA). I have a lot of experience working with clients to ensure their website is excellent and meets their needs.  I find that SCRUM is a valuable technique for maintaining communication and understanding between the technical and non-technical people on a team.</p>
+      </section>
+      <section>
+        <h3>Usability eXperience (UX)</h3>
+        <p>Though I am not a UX Designer, I have have worked with them in the past, and consider UX a part of requirements gathering.  I was once asked to present a topic to Rails Girl Philly a few years ago, and chose UX, because it is an important aspect of web development.  Please see the outline of my presentation on my <a href="https://docs.google.com/document/d/1yNSOTfuqjEuzHiecJ7AABn-Pvv-K99PUHTioZCJFfYM/" target="blank">Planning and Implementing Websites Process</a></p>
+      </section>
+      <section>
+        <h3>Developing automated tests</h3>
+        <p>After starting to use tests in 2006 for a Ruby on Rails project, I have come to value the importance of coding in parallel with the tests. When all coding is done in relation to tests, the tests are improved, and there is assurances that the code meets the requirements of the tests. The better the tests, and the more the code is 'covered' by tests, the safer it is to make changes to software without unforseen problems.</p>
+      </section>
+    </article>
+  </section>
+  <footer id="footer">
+    <!-- a href="http://feeds.feedburner.com/TayloredWebSites" rel="alternate" type="application/rss+xml"><img src="http://www.feedburner.com/fb/images/pub/feed-icon16x16.png" alt="Subscribe in a Reader" style="vertical-align:middle;border:0"/></a>&nbsp;<a href="http://feeds.feedburner.com/TayloredWebSites" rel="alternate" type="application/rss+xml" class="nowrap">Subscribe in a reader</a -->
+  </footer>
+</body>
+</html>
